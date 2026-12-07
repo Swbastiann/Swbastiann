@@ -106,8 +106,8 @@ Full-stack tourism platform developed in an academic context, focused on helping
 ## 🌐 Connect with Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/juan-sebasti%C3%A1n-burbano-mesias)
-- 📧 [Email](mailto:jsebastib@gmail.com)
 - 🐙 [GitHub](https://github.com/Swbastiann)
+- 📧 [Email]: jsebastib@gmail.com.
 
 ---
 
